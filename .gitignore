@@ -1,0 +1,10 @@
+.wrangler
+.netlify
+.dev.vars*
+node_modules
+.DS_Store
+Thumbs.db
+/*.mp4
+/*.mp3
+/*.jpg
+/*.jpeg

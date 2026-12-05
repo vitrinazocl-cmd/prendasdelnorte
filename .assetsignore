@@ -1,0 +1,12 @@
+.git
+.gitignore
+.assetsignore
+.wrangler
+.netlify
+wrangler.jsonc
+wrangler.toml
+/*.mp4
+/*.mp3
+/*.jpg
+/*.jpeg
+/*.png
